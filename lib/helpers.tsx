@@ -12,6 +12,9 @@ import { AlbumProps } from "../components/Album.tsx";
 
 export const markdownRenderOptions: RenderOptions = {
   allowedTags: ["center"],
+  allowedAttributes: {
+    a: ["style"],
+  },
 };
 
 export async function getPagesMarkdown(page: string) {

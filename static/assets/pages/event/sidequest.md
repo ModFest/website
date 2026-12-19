@@ -38,7 +38,7 @@ For example - a mod that has tons of swords, ghosts and goblins, or a minigame o
 
 <br/>
 
-If you'd like more information on the participation process, feel free to read our [participant guide](/pages/modfest).
+If you'd like more information on the participation process, feel free to read our <a href="/pages/modfest" style="color: #e69209;">participant guide</a>.
 
 ---
 
