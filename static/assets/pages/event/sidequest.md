@@ -53,6 +53,6 @@ The adventurer's guild has called the bravest, strongest, cleverest and silliest
 
 You need not fare alone in your journey: Many merchants, mercenaries, and all around helpful types have set up shop throughout the hollow to the adventure going!
 
-So! Form a party, catch up on the local folklore, and come explore *Lake Hearken*, the *Plenilune Mountains*... or even, gods forbid, the *Great Boreal Woods*.
+So! Form a party, catch up on the local folklore, and come explore *Lake Petrichor*, *Whitethorn Mountain*... or even, gods forbid, the *Great Boreal Woods*.
 
 They whisper in the guild halls that the only way to survive in this ancient land is to study the myths, learn the terrain, and above all else: *don't split up the party*...
